@@ -36,17 +36,6 @@ C'est ici que la magie opère. Je gère ma propre infrastructure pour tester, d�
 - 🐳 **Conteneurisation :** Déploiement d'architectures via Docker et Docker Compose.
 - 👨‍💻 **Réseau :** Configuration de VPN, reverse-proxy et sécurité réseau.
 
-
----
-
-### 📊 GitHub Stats
-<p align="left">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=alexisbaratte&show_icons=true&theme=vision-friendly-dark&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexisbaratte&layout=compact&theme=vision-friendly-dark" />
-</p>
-
----
-
 ### 📫 Me contacter
 <p align="left">
 <a href="https://www.linkedin.com/in/alexis-baratte-5b8705367/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -57,5 +46,3 @@ C'est ici que la magie opère. Je gère ma propre infrastructure pour tester, d�
 ### Ce que je veux apprendre
 
 - Java, C, C++, ASM
-
-- Développer un jeu vidéo
