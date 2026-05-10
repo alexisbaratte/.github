@@ -15,12 +15,19 @@ Mes outils et langages favoris :
 ### 🏗️ Mon Homelab & Hardware
 C'est ici que la magie opère. Je gère ma propre infrastructure pour tester, déployer et apprendre.
 
-*   **Serveur Principal :** ??? **Dell PowerEdge R630**
+*   **Serveur Principal :** 🖥️ **Dell PowerEdge R630**
     *   **CPU:** 2x Intel Xeon E5-2620 v3
     *   **RAM:** 32GB DDR4 ECC
     *   **Stockage:** 3.94 TiB
-    *   **OS:** Proxmox
-*   **Services hébergés :** ?? Docker, [ex: Nextcloud, Plex, Home Assistant]
+    *   **OS:** Proxmox 9.1.9
+
+    **Serveur Secondaire :** 🖥️ **Dell Optiplex XE2**
+    *   **CPU:** 1x Intel i3-4330
+    *   **RAM:** 18GB DDR3
+    *   **Stockage:** 500GB
+    *   **OS:** Proxmox 9.1.9
+    
+*   **Services hébergés :** 🐳 Docker, Pterodactyl, Jellyfin, Gitea, Wireguard
 
 ---
 
